@@ -1,0 +1,1 @@
+python "E:\±à³Ì\soso OS3.1\C\system\soso OS.py"

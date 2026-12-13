@@ -1,0 +1,15 @@
+{
+  "id": "cortana",
+  "name": "Cortana",
+  "version": "1.0",
+  "icon": "🎙",
+  "description": "桌面语音助手：蓝色双环会转，能用系统中文语音说话、听你说话，接 Ollama 大脑；还会报时间、调音量、锁屏、关机、读文件、倒计时提醒、帮你搜索。",
+  "author": "单弘宇",
+  "entry": "主文件.py",
+  "embed": false,
+  "embed_func": "create_ui",
+  "embed_width": 820,
+  "embed_height": 620,
+  "install_time": "2026-11-15 14:17:18",
+  "updated_at": "2026-11-15 14:17:18"
+}

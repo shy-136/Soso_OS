@@ -1,0 +1,11 @@
+{
+  "id": "stickman_jump",
+  "name": "火柴人跳跃",
+  "version": "1.0",
+  "icon": "🏃",
+  "author": "单弘宇",
+  "entry": "main.py",
+  "description": "空格 / 点击起跳，躲开迎面而来的方块，越跑越快。黑白火柴人风格，最高分记在本应用目录里。",
+  "install_time": "2026-11-15 13:16:28",
+  "updated_at": "2026-11-15 13:16:28"
+}

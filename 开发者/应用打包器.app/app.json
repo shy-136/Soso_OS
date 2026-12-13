@@ -1,0 +1,14 @@
+{
+  "id": "packager_app",
+  "name": "应用打包器",
+  "version": "1.0",
+  "icon": "📦",
+  "author": "单弘宇",
+  "description": "把一份应用源目录打成 .app（强制内嵌），成品进 开发者 文件夹。",
+  "entry": "main.py",
+  "embed": true,
+  "embed_func": "create_ui",
+  "embed_width": 640,
+  "embed_height": 420,
+  "pack_mode": "app"
+}

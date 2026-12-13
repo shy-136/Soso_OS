@@ -1,0 +1,52 @@
+[
+  {
+    "id": "calculator",
+    "name": "计算器",
+    "description": "一个简单的计算器应用",
+    "version": "1.0",
+    "size": "1.2 MB",
+    "icon": "🧮",
+    "status": "installed",
+    "path": ""
+  },
+  {
+    "id": "paint",
+    "name": "画图",
+    "description": "一个简单的画图工具",
+    "version": "1.0",
+    "size": "2.5 MB",
+    "icon": "🎨",
+    "status": "installed",
+    "path": "d:\\Desktop\\单弘宇\\Soso OS 2\\C\\Users\\admin\\Desktop\\..\\Applications\\paint"
+  },
+  {
+    "id": "music",
+    "name": "音乐播放器",
+    "description": "一个简单的音乐播放器",
+    "version": "1.0",
+    "size": "3.0 MB",
+    "icon": "🎵",
+    "status": "installed",
+    "path": "d:\\Desktop\\单弘宇\\Soso OS 2\\C\\Users\\admin\\Desktop\\..\\Applications\\music"
+  },
+  {
+    "id": "video",
+    "name": "视频播放器",
+    "description": "一个简单的视频播放器",
+    "version": "1.0",
+    "size": "4.5 MB",
+    "icon": "🎬",
+    "status": "installed",
+    "path": "d:\\Desktop\\单弘宇\\Soso OS 2\\C\\Users\\admin\\Desktop\\..\\Applications\\video"
+  },
+  {
+    "id": "weather",
+    "name": "天气",
+    "description": "显示当前天气信息",
+    "version": "1.0",
+    "size": "1.8 MB",
+    "icon": "🌤️",
+    "status": "installed",
+    "path": "d:\\Desktop\\单弘宇\\Soso OS 2\\C\\Users\\admin\\Desktop\\..\\Applications\\weather"
+  }
+]
